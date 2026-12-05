@@ -7,6 +7,7 @@ ON THE WAY TO BE GOOD AT DSA
 ## Array
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
 | [0904-fruit-into-baskets](https://github.com/ParteekMarve/DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ParteekMarve/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ParteekMarve/DSA/tree/master/1004-max-consecutive-ones-iii) |
@@ -70,10 +71,12 @@ ON THE WAY TO BE GOOD AT DSA
 ## Two Pointers
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/ParteekMarve/DSA/tree/master/0680-valid-palindrome-ii) |
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/ParteekMarve/DSA/tree/master/0680-valid-palindrome-ii) |
 ## Dynamic Programming
 |  |
@@ -87,4 +90,12 @@ ON THE WAY TO BE GOOD AT DSA
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ParteekMarve/DSA/tree/master/0032-longest-valid-parentheses) |
+## Sorting
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
