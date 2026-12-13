@@ -7,6 +7,7 @@ ON THE WAY TO BE GOOD AT DSA
 ## Array
 |  |
 | ------- |
+| [0057-insert-interval](https://github.com/ParteekMarve/DSA/tree/master/0057-insert-interval) |
 | [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
 | [0904-fruit-into-baskets](https://github.com/ParteekMarve/DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ParteekMarve/DSA/tree/master/0930-binary-subarrays-with-sum) |
