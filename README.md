@@ -8,6 +8,7 @@ ON THE WAY TO BE GOOD AT DSA
 |  |
 | ------- |
 | [0057-insert-interval](https://github.com/ParteekMarve/DSA/tree/master/0057-insert-interval) |
+| [0135-candy](https://github.com/ParteekMarve/DSA/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
 | [0904-fruit-into-baskets](https://github.com/ParteekMarve/DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ParteekMarve/DSA/tree/master/0930-binary-subarrays-with-sum) |
@@ -78,6 +79,7 @@ ON THE WAY TO BE GOOD AT DSA
 ## Greedy
 |  |
 | ------- |
+| [0135-candy](https://github.com/ParteekMarve/DSA/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/ParteekMarve/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/ParteekMarve/DSA/tree/master/0680-valid-palindrome-ii) |
