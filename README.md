@@ -7,6 +7,7 @@ ON THE WAY TO BE GOOD AT DSA
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/ParteekMarve/DSA/tree/master/0045-jump-game-ii) |
 | [0057-insert-interval](https://github.com/ParteekMarve/DSA/tree/master/0057-insert-interval) |
 | [0135-candy](https://github.com/ParteekMarve/DSA/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
@@ -79,6 +80,7 @@ ON THE WAY TO BE GOOD AT DSA
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/ParteekMarve/DSA/tree/master/0045-jump-game-ii) |
 | [0135-candy](https://github.com/ParteekMarve/DSA/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/ParteekMarve/DSA/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/ParteekMarve/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -87,6 +89,7 @@ ON THE WAY TO BE GOOD AT DSA
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ParteekMarve/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0045-jump-game-ii](https://github.com/ParteekMarve/DSA/tree/master/0045-jump-game-ii) |
 | [0678-valid-parenthesis-string](https://github.com/ParteekMarve/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Stack
 |  |
