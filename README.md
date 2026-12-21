@@ -118,10 +118,12 @@ ON THE WAY TO BE GOOD AT DSA
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
+| [0110-balanced-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0110-balanced-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
+| [0110-balanced-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0110-balanced-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -130,4 +132,5 @@ ON THE WAY TO BE GOOD AT DSA
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
+| [0110-balanced-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0110-balanced-binary-tree) |
 <!---LeetCode Topics End-->
