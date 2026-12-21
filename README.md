@@ -114,4 +114,20 @@ ON THE WAY TO BE GOOD AT DSA
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/ParteekMarve/DSA/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0620-not-boring-movies](https://github.com/ParteekMarve/DSA/tree/master/0620-not-boring-movies) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
