@@ -119,11 +119,13 @@ ON THE WAY TO BE GOOD AT DSA
 | ------- |
 | [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0110-balanced-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0110-balanced-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -133,4 +135,9 @@ ON THE WAY TO BE GOOD AT DSA
 | ------- |
 | [0100-same-tree](https://github.com/ParteekMarve/DSA/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0110-balanced-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/ParteekMarve/DSA/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
